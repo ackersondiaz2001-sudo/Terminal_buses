@@ -1,0 +1,24 @@
+{%include 'Inicio.html'%}
+
+
+<div class="container">
+    <div class="row">
+        <div class="col-4">
+
+        </div>
+        <div class="col-8">
+            <form method="POST">{% csrf_token %}
+                {{form.as_p}}
+                <button type="submit">Guardar</button>
+            </form>
+            {%if messages %}
+                {%for message in messages %}
+                <div class="alert alert-info" role="alert" >
+                    {{message}}
+                </div>
+                {%endfor%}
+            {%endif%}
+        </div>
+    </div>
+</div>
+

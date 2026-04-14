@@ -1,0 +1,7 @@
+
+<form method="post">{% csrf_token %}
+    Usuario: <input type="text" name="username" id="username">
+    Contraseña: <input type="password" name="password" id="password">
+    <input type="submit" value="Iniciar Sesión">
+</form>
+<a href="{% url 'registro_usuario' %}" class="btn btn-primary">registrarse</a>

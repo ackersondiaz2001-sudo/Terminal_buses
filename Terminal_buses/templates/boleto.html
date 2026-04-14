@@ -1,0 +1,18 @@
+<h1> Boleto de Viaje</h1>
+{%for boleto in boletos%}
+<p><strong>Pasajero:</strong> {{ boleto.pasajero.nombre }}</p>
+<p><strong>DPI:</strong> {{ boleto.pasajero.dpi }}</p>
+<p><strong>Correo:</strong> {{ boleto.pasajero.correo }}</p>
+
+<hr>
+
+<p><strong>Bus:</strong> {{ boleto.viaje.bus.placa }}</p>
+<p><strong>Ruta:</strong> {{ boleto.viaje.ruta.origen }} → {{ boleto.viaje.ruta.destino }}</p>
+<p><strong>Precio:</strong> Q{{ boleto.viaje.ruta.precios }}</p>
+
+<hr>
+
+<p><strong>Fecha:</strong> {{ boleto.viaje.fecha }}</p>
+<p><strong>Hora:</strong> {{ boleto.viaje.salida }}</p>
+<p><strong>Asiento:</strong> {{ boleto.no_asiento }}</p>
+{%endfor%}
